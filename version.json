@@ -1,14 +1,14 @@
 {
-  "version": "3.9.9",
+  "version": "3.10.0",
   "mandatory": false,
-  "name": "Prometeo YouTube Studio Panel",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.9/PROMETEO_Android.apk",
+  "name": "Prometeo Quitanieves Edition",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.0/PROMETEO_Android.apk",
   "releaseDate": "2026-12-07",
-  "versionCode": 399,
+  "versionCode": 400,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Nuevo panel visual YouTube Studio · Mente Gatuna con KPIs y gráfica de últimos vídeos",
-    "Controles táctiles e inclinómetro móvil en Roll Away 3D y Overboard! 3D"
+    "Quitanieves autónoma PROMETEO que limpia capa a capa la nieve acumulada con chorro de nieve y rotativo ámbar",
+    "Panel visual YouTube Studio · Mente Gatuna y controles táctiles/inclinómetro en los juegos 3D"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.9/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.0/PROMETEO_Android.apk"
 }
