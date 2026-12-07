@@ -1,14 +1,14 @@
 {
-  "version": "3.9.8",
+  "version": "3.9.9",
   "mandatory": false,
-  "name": "Prometeo Arcade Mobile",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.8/PROMETEO_Android.apk",
+  "name": "Prometeo YouTube Studio Panel",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.9/PROMETEO_Android.apk",
   "releaseDate": "2026-12-07",
-  "versionCode": 398,
+  "versionCode": 399,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Controles táctiles transparentes (cruceta + Babor/Estribor) en Overboard! 3D",
-    "Controles táctiles + Inclinómetro/Giroscopio opcional en Roll Away 3D (Kula World)"
+    "Nuevo panel visual YouTube Studio · Mente Gatuna con KPIs y gráfica de últimos vídeos",
+    "Controles táctiles e inclinómetro móvil en Roll Away 3D y Overboard! 3D"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.8/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.9/PROMETEO_Android.apk"
 }
