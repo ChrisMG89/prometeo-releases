@@ -1,15 +1,14 @@
 {
-  "version": "3.9.7",
+  "version": "3.9.8",
   "mandatory": false,
-  "name": "Prometeo Visual FX Suite",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.7/PROMETEO_Android.apk",
-  "releaseDate": "2026-11-29",
-  "versionCode": 397,
+  "name": "Prometeo Arcade Mobile",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.8/PROMETEO_Android.apk",
+  "releaseDate": "2026-12-07",
+  "versionCode": 398,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Estudio Visual KDP en 3 pasos (Temática -> Estilo -> Plantillas)",
-    "12 Temáticas (JDM, Anime, Mandalas, Cozy...)",
-    "7 Estilos artísticos"
+    "Controles táctiles transparentes (cruceta + Babor/Estribor) en Overboard! 3D",
+    "Controles táctiles + Inclinómetro/Giroscopio opcional en Roll Away 3D (Kula World)"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.7/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.9.8/PROMETEO_Android.apk"
 }
