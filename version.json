@@ -1,14 +1,14 @@
 {
-  "version": "3.10.1",
+  "version": "3.10.2",
   "mandatory": false,
-  "name": "Prometeo Agencia Modelos",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.1/PROMETEO_Android.apk",
+  "name": "Prometeo Agencia Pro CRM",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.2/PROMETEO_Android.apk",
   "releaseDate": "2026-12-15",
-  "versionCode": 401,
+  "versionCode": 402,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Nuevo botón y panel visual 📸 Agencia Modelos (Astrid, Nyxie, Daiana y Sigrid)",
-    "Packs PPV, Cola de Posts 0% baneo, Archivador 99_USADAS, Analizador EJEMPLOS y RunPod Guard"
+    "Avatares circulares reales de Astrid, Nyxie, Daiana y Sigrid + indicador 'Muro hasta'",
+    "Miniaturas con ↻ Cambiar / 🗑 Descartar, chivato VIP $14.99, pestaña Ballenas & Stats CRM y paleta 100% Ámbar/Fuego"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.1/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.2/PROMETEO_Android.apk"
 }
