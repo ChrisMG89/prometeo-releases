@@ -1,14 +1,14 @@
 {
-  "version": "3.10.6",
+  "version": "3.10.7",
   "mandatory": false,
-  "name": "Prometeo CRM Seguro & Stock Real",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.6/PROMETEO_Android.apk",
+  "name": "Prometeo CRM por Modelo & Scroll",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.7/PROMETEO_Android.apk",
   "releaseDate": "2026-12-16",
-  "versionCode": 406,
+  "versionCode": 407,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Stock real en disco en todas las auditorías (sin cifras antiguas de registro_publicaciones.md)",
-    "Campo estado/notas y badge NO CONTACTAR en tarjetas CRM (Kuntman69, mikemikehappy, Sake314) + regla de DMs abiertos"
+    "Ballenas & Stats filtradas automáticamente por la modelo seleccionada (Astrid, Nyxie, Daiana o Sigrid) con botón opcional 'Ver todas'",
+    "Barra de scroll ámbar visible + fix definitivo de encadenado de rueda desde el cuadro de texto"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.6/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.7/PROMETEO_Android.apk"
 }
