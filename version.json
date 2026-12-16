@@ -1,14 +1,13 @@
 {
-  "version": "3.10.4",
+  "version": "3.10.5",
   "mandatory": false,
-  "name": "Prometeo Ventana Flotante Pro",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.4/PROMETEO_Android.apk",
+  "name": "Prometeo Scroll Fluido",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.5/PROMETEO_Android.apk",
   "releaseDate": "2026-12-16",
-  "versionCode": 404,
+  "versionCode": 405,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Ventana de Astrid Studio movible (arrastrar), minimizable a barra flotante, maximizable y restaurable",
-    "Cuadro de texto y resultados CRM/Estadísticas más amplios y legibles"
+    "Corregido el scroll en toda la ventana de Astrid Studio (flex-1 min-h-0) y en los resultados de auditoría/CRM"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.4/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.5/PROMETEO_Android.apk"
 }
