@@ -1,13 +1,14 @@
 {
-  "version": "3.10.5",
+  "version": "3.10.6",
   "mandatory": false,
-  "name": "Prometeo Scroll Fluido",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.5/PROMETEO_Android.apk",
+  "name": "Prometeo CRM Seguro & Stock Real",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.6/PROMETEO_Android.apk",
   "releaseDate": "2026-12-16",
-  "versionCode": 405,
+  "versionCode": 406,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Corregido el scroll en toda la ventana de Astrid Studio (flex-1 min-h-0) y en los resultados de auditoría/CRM"
+    "Stock real en disco en todas las auditorías (sin cifras antiguas de registro_publicaciones.md)",
+    "Campo estado/notas y badge NO CONTACTAR en tarjetas CRM (Kuntman69, mikemikehappy, Sake314) + regla de DMs abiertos"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.5/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.6/PROMETEO_Android.apk"
 }
