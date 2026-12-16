@@ -1,14 +1,14 @@
 {
-  "version": "3.10.7",
+  "version": "3.10.8",
   "mandatory": false,
-  "name": "Prometeo CRM por Modelo & Scroll",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.7/PROMETEO_Android.apk",
+  "name": "Prometeo Manual Operativo Fansly",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.8/PROMETEO_Android.apk",
   "releaseDate": "2026-12-16",
-  "versionCode": 407,
+  "versionCode": 408,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Ballenas & Stats filtradas automáticamente por la modelo seleccionada (Astrid, Nyxie, Daiana o Sigrid) con botón opcional 'Ver todas'",
-    "Barra de scroll ámbar visible + fix definitivo de encadenado de rueda desde el cuadro de texto"
+    "Manual operativo Fansly integrado: pasos exactos de clics en post, Mass DM, PPV, encuesta fijada y S4S",
+    "Alertas automáticas en ¿Qué toca hacer HOY? para encuesta fijada (cada 2-3 semanas) y S4S semanal Astrid ↔ Nyxie"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.7/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.8/PROMETEO_Android.apk"
 }
