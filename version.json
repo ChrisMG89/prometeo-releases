@@ -1,14 +1,13 @@
 {
-  "version": "3.10.8",
+  "version": "3.10.9",
   "mandatory": false,
-  "name": "Prometeo Manual Operativo Fansly",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.8/PROMETEO_Android.apk",
+  "name": "Prometeo Scroll Gecko/Waterfox",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.9/PROMETEO_Android.apk",
   "releaseDate": "2026-12-16",
-  "versionCode": 408,
+  "versionCode": 409,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Manual operativo Fansly integrado: pasos exactos de clics en post, Mass DM, PPV, encuesta fijada y S4S",
-    "Alertas automáticas en ¿Qué toca hacer HOY? para encuesta fijada (cada 2-3 semanas) y S4S semanal Astrid ↔ Nyxie"
+    "Fix definitivo de scroll en Waterfox/Firefox/Chrome (altura explícita h-[90vh] + onWheel + scrollbar ámbar nativo)"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.8/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.9/PROMETEO_Android.apk"
 }
