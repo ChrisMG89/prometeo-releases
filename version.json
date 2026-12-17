@@ -1,13 +1,14 @@
 {
-  "version": "3.10.9",
+  "version": "3.11.0",
   "mandatory": false,
-  "name": "Prometeo Scroll Gecko/Waterfox",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.9/PROMETEO_Android.apk",
-  "releaseDate": "2026-12-16",
-  "versionCode": 409,
+  "name": "Prometeo Progreso & Qwen2.5-VL",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.0/PROMETEO_Android.apk",
+  "releaseDate": "2026-12-17",
+  "versionCode": 410,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Fix definitivo de scroll en Waterfox/Firefox/Chrome (altura explícita h-[90vh] + onWheel + scrollbar ámbar nativo)"
+    "Barra de progreso en vivo, % real, tiempo transcurrido y ETA en EJEMPLOS (qwen2.5vl:latest) y en todas las operaciones (CRM/Stats, Packs, Cola)",
+    "Prompt SDXL directo en inglés sin censura en EJEMPLOS con qwen2.5vl:latest (hasta 60 imágenes por lote)"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.10.9/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.0/PROMETEO_Android.apk"
 }
