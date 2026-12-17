@@ -1,14 +1,14 @@
 {
-  "version": "3.11.0",
+  "version": "3.11.1",
   "mandatory": false,
-  "name": "Prometeo Progreso & Qwen2.5-VL",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.0/PROMETEO_Android.apk",
+  "name": "Prometeo Qwen2.5-VL Background & hh:mm:ss",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.1/PROMETEO_Android.apk",
   "releaseDate": "2026-12-17",
-  "versionCode": 410,
+  "versionCode": 411,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Barra de progreso en vivo, % real, tiempo transcurrido y ETA en EJEMPLOS (qwen2.5vl:latest) y en todas las operaciones (CRM/Stats, Packs, Cola)",
-    "Prompt SDXL directo en inglés sin censura en EJEMPLOS con qwen2.5vl:latest (hasta 60 imágenes por lote)"
+    "Análisis de EJEMPLOS con qwen2.5vl:latest en segundo plano (640px, timeout 300s, sin errores en repertorio y sin timeouts HTTP)",
+    "Tiempo transcurrido y ETA formateados en horas, minutos y segundos (hh:mm:ss) + barra de progreso visible al minimizar"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.0/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.1/PROMETEO_Android.apk"
 }
