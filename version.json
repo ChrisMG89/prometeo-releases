@@ -1,14 +1,14 @@
 {
-  "version": "3.11.2",
+  "version": "3.11.3",
   "mandatory": false,
-  "name": "Prometeo Exportación & Scroll EJEMPLOS",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.2/PROMETEO_Android.apk",
-  "releaseDate": "2026-12-17",
-  "versionCode": 412,
+  "name": "Prometeo Qwen2.5-VL 4GB VRAM Tuned",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.3/PROMETEO_Android.apk",
+  "releaseDate": "2026-12-18",
+  "versionCode": 413,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Botones 'Copiar todo', 'Descargar lote .md' y 'Repertorio .md' + botón Copiar en cada imagen de EJEMPLOS",
-    "Contenedor con scroll independiente y barra ámbar para la lista de prompts generados"
+    "Optimizado qwen2.5vl:latest para GTX 1650 Ti 4GB VRAM (512px + num_ctx 1024, ~2m45s/foto sin timeouts)",
+    "Añadido botón Detener en EJEMPLOS para cancelar el análisis en segundo plano tras la foto actual"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.2/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.3/PROMETEO_Android.apk"
 }
