@@ -1,14 +1,14 @@
 {
-  "version": "3.11.4",
+  "version": "3.12.0",
   "mandatory": false,
-  "name": "Prometeo Scroll Cómodo & Píldora Slim",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.4/PROMETEO_Android.apk",
-  "releaseDate": "2026-12-19",
-  "versionCode": 414,
+  "name": "Prometeo Cerebro 3D & Galaxia Orbital",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.0/PROMETEO_Android.apk",
+  "releaseDate": "2026-12-22",
+  "versionCode": 415,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Barra de scroll más ancha y manejable en Astrid Studio + auto-scroll directo al informe CRM al finalizar",
-    "Corregida la píldora vertical en modo Lluvia para que no se ensanche con el texto"
+    "Rediseño de BrainConnectome3D a nube de puntos de alta densidad (8.500 puntos: hemisferios, cerebelo y tronco) con haces sinápticos en Ámbar/Fuego",
+    "Nuevo modo Galaxia Orbital 3D (4 órbitas concéntricas + núcleo geodésico), callouts HUD 3D->2D y buscador flotante"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.11.4/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.0/PROMETEO_Android.apk"
 }
