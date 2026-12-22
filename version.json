@@ -1,14 +1,14 @@
 {
-  "version": "3.12.0",
+  "version": "3.12.1",
   "mandatory": false,
-  "name": "Prometeo Cerebro 3D & Galaxia Orbital",
-  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.0/PROMETEO_Android.apk",
+  "name": "Prometeo Cerebro Estelar & Anti-Duplicados",
+  "downloadUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.1/PROMETEO_Android.apk",
   "releaseDate": "2026-12-22",
-  "versionCode": 415,
+  "versionCode": 416,
   "githubRepo": "ChrisMG89/prometeo-releases",
   "changelog": [
-    "Rediseño de BrainConnectome3D a nube de puntos de alta densidad (8.500 puntos: hemisferios, cerebelo y tronco) con haces sinápticos en Ámbar/Fuego",
-    "Nuevo modo Galaxia Orbital 3D (4 órbitas concéntricas + núcleo geodésico), callouts HUD 3D->2D y buscador flotante"
+    "Nodos del Cerebro 3D y Galaxia renderizados como estrellas finas en 1 solo draw call (THREE.Points) para máxima nitidez y FPS",
+    "Selector Cerebro | Galaxia integrado junto a 3D | Clásica, registro persistente de Mente Gatuna (V01-V27) y guard anti-procesos Python duplicados"
   ],
-  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.0/PROMETEO_Android.apk"
+  "githubReleaseUrl": "https://github.com/ChrisMG89/prometeo-releases/releases/download/v3.12.1/PROMETEO_Android.apk"
 }
